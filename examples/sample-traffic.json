@@ -1,0 +1,22 @@
+[
+  { "timestamp": 1700000000000, "load": 750, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000060000, "load": 780, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000120000, "load": 795, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000180000, "load": 810, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000240000, "load": 825, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000300000, "load": 840, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000360000, "load": 855, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000420000, "load": 870, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000480000, "load": 885, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000540000, "load": 900, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000600000, "load": 915, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000660000, "load": 930, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000720000, "load": 945, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000780000, "load": 960, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000840000, "load": 975, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000900000, "load": 990, "subnetId": "us-east-1a" },
+  { "timestamp": 1700000960000, "load": 1005, "subnetId": "us-east-1a" },
+  { "timestamp": 1700001020000, "load": 1020, "subnetId": "us-east-1a" },
+  { "timestamp": 1700001080000, "load": 1035, "subnetId": "us-east-1a" },
+  { "timestamp": 1700001140000, "load": 1050, "subnetId": "us-east-1a" }
+]
