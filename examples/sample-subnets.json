@@ -1,0 +1,42 @@
+[
+  {
+    "id": "us-east-1a",
+    "cidr": "10.0.1.0/24",
+    "capacity": 1500,
+    "currentLoad": 800,
+    "priority": 9,
+    "latency": 15
+  },
+  {
+    "id": "us-east-1b",
+    "cidr": "10.0.2.0/24",
+    "capacity": 2000,
+    "currentLoad": 1200,
+    "priority": 8,
+    "latency": 18
+  },
+  {
+    "id": "us-west-2a",
+    "cidr": "10.1.1.0/24",
+    "capacity": 1800,
+    "currentLoad": 600,
+    "priority": 7,
+    "latency": 35
+  },
+  {
+    "id": "eu-central-1a",
+    "cidr": "10.2.1.0/24",
+    "capacity": 2200,
+    "currentLoad": 1500,
+    "priority": 8,
+    "latency": 45
+  },
+  {
+    "id": "ap-southeast-1a",
+    "cidr": "10.3.1.0/24",
+    "capacity": 1600,
+    "currentLoad": 400,
+    "priority": 6,
+    "latency": 80
+  }
+]
